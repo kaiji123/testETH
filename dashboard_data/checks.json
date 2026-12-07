@@ -1,0 +1,156 @@
+{
+ "rows": [
+  {
+   "id": "A1",
+   "paper": "Anthropic",
+   "check": "eight-square identity",
+   "result": "PASS",
+   "key": "01"
+  },
+  {
+   "id": "A2",
+   "paper": "Anthropic",
+   "check": "block identity t=1",
+   "result": "PASS",
+   "key": "02"
+  },
+  {
+   "id": "A2",
+   "paper": "Anthropic",
+   "check": "block identity t=2",
+   "result": "PASS",
+   "key": "03"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "cost of A_0, rows merged",
+   "result": "PASS",
+   "key": "04"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "cost of A_0, cols merged",
+   "result": "PASS",
+   "key": "05"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "cost of A_1, rows merged",
+   "result": "PASS",
+   "key": "06"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "cost of A_1, cols merged",
+   "result": "PASS",
+   "key": "07"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "rows-cost + cols-cost of A_0 (claim <= 11t = 11; diagonals were 12)",
+   "result": "PASS",
+   "key": "08"
+  },
+  {
+   "id": "A3",
+   "paper": "Anthropic",
+   "check": "rows-cost + cols-cost of A_1 (claim <= 11t = 11; diagonals were 12)",
+   "result": "PASS",
+   "key": "09"
+  },
+  {
+   "id": "A4",
+   "paper": "Anthropic",
+   "check": "network Z == #SAT (n=5, m=4)",
+   "result": "PASS",
+   "key": "10"
+  },
+  {
+   "id": "A4",
+   "paper": "Anthropic",
+   "check": "network Z == #SAT (n=6, m=5)",
+   "result": "PASS",
+   "key": "11"
+  },
+  {
+   "id": "A4",
+   "paper": "Anthropic",
+   "check": "network Z == #SAT (n=7, m=6)",
+   "result": "PASS",
+   "key": "12"
+  },
+  {
+   "id": "A5",
+   "paper": "Anthropic",
+   "check": "one grid level, 2x2, random integer W (trial 0)",
+   "result": "PASS",
+   "key": "13"
+  },
+  {
+   "id": "A5",
+   "paper": "Anthropic",
+   "check": "one grid level, 2x2, random integer W (trial 1)",
+   "result": "PASS",
+   "key": "14"
+  },
+  {
+   "id": "A5",
+   "paper": "Anthropic",
+   "check": "one grid level, 2x2, random integer W (trial 2)",
+   "result": "PASS",
+   "key": "15"
+  },
+  {
+   "id": "O1",
+   "paper": "OpenAI (reconstructed)",
+   "check": "worked example H(T)",
+   "result": "PASS",
+   "key": "16"
+  },
+  {
+   "id": "O2-O4 n=6",
+   "paper": "OpenAI (reconstructed)",
+   "check": "n=6 m=12 \u2014 #F=14, H(0)=14, H(1) split=16, deg H=4",
+   "result": "PASS",
+   "key": "17"
+  },
+  {
+   "id": "O2-O4 n=8",
+   "paper": "OpenAI (reconstructed)",
+   "check": "n=8 m=16 \u2014 #F=28, H(0)=28, H(1) split=24, deg H=6",
+   "result": "PASS",
+   "key": "18"
+  },
+  {
+   "id": "O2-O4 n=10",
+   "paper": "OpenAI (reconstructed)",
+   "check": "n=10 m=22 \u2014 #F=32, H(0)=32, H(1) split=16, deg H=8",
+   "result": "PASS",
+   "key": "19"
+  },
+  {
+   "id": "O2-O4 n=12",
+   "paper": "OpenAI (reconstructed)",
+   "check": "n=12 m=26 \u2014 #F=189, H(0)=189, H(1) split=198, deg H=9",
+   "result": "PASS",
+   "key": "20"
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dashboard_data.py",
+   "value": "\"\"\"Turn results.json (written by bench.py) into the JSON files the results dashboard reads.\nEach file is {rows, meta}; meta carries this script's own text so readers can see how rows were made.\"\"\"\nimport json\nimport os\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = os.path.join(HERE, \"dashboard_data\")\nCODE = open(os.path.abspath(__file__)).read()\nR = json.load(open(os.path.join(HERE, \"results.json\")))\n\n\ndef dump(name, rows):\n    os.makedirs(OUT, exist_ok=True)\n    meta = [{\"label\": \"export_dashboard_data.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": \"results.json from bench.py (seed 0)\"}]\n    with open(os.path.join(OUT, name), \"w\") as fh:\n        json.dump({\"rows\": rows, \"meta\": meta}, fh, indent=1)\n\n\nchecks = []\nfor r in R[\"anthropic_checks\"]:\n    checks.append({\"id\": r[\"test\"].split()[0], \"paper\": \"Anthropic\", \"check\": \" \".join(r[\"test\"].split()[1:]),\n                   \"result\": \"PASS\" if r[\"pass\"] else \"FAIL\"})\nfor r in R[\"openai_checks\"]:\n    name = \" \".join(r[\"test\"].split()[1:])\n    if \"deg_H\" in r:\n        name += f\" \u2014 #F={r['#F']}, H(0)={r['H(0)']}, H(1) split={r['H(1)_split_product']}, deg H={r['deg_H']}\"\n    checks.append({\"id\": r[\"test\"].split()[0] + (\" \" + r[\"test\"].split()[1] if \"deg_H\" in r else \"\"),\n                   \"paper\": \"OpenAI (reconstructed)\", \"check\": name, \"result\": \"PASS\" if r[\"pass\"] else \"FAIL\"})\nfor i, c in enumerate(checks):\n    c[\"key\"] = f\"{i + 1:02d}\"\ndump(\"checks.json\", checks)\n\ntimings = []\nfor method, label in ((\"bruteforce\", \"Brute force\"), (\"dpll\", \"DPLL\")):\n    for r in R[\"timings\"][method]:\n        timings.append({\"method\": label, \"n\": r[\"n\"], \"ms\": round(r[\"sec\"] * 1000, 4)})\ndump(\"timings.json\", timings)\n\noc = []\nfor r in R[\"openai_cost\"]:\n    oc.append({\"log10_n\": float(r[\"n\"][3:]), \"headline_C1\": round(r[\"headline_ratio_C=1\"], 4),\n               \"headline_C3\": round(r[\"headline_ratio_C=3\"], 4), \"interpolation_C1\": round(r[\"interp_ratio_C=1\"], 4),\n               \"design_groups_r\": round(r[\"design_groups_r\"], 3)})\ndump(\"openai_cost.json\", oc)\n\nal = [{\"level\": p[\"level\"], \"log10_K\": p[\"log10_K_l\"], \"e_l\": p[\"e_l\"],\n       \"exponent_per_n\": round(6 * p[\"e_l\"] * 4.26, 3)} for p in R[\"anthropic_levels\"]]\ndump(\"anthropic_levels.json\", al)\n\na = R[\"anthropic_cost\"]\nsummary = [{\"key\": \"summary\",\n            \"bruteforce_base\": round(R[\"fitted_base\"][\"bruteforce\"], 3),\n            \"dpll_base\": round(R[\"fitted_base\"][\"dpll\"], 3),\n            \"counters_agree\": \"yes\" if R[\"counters_agree\"] else \"no\",\n            \"anthropic_first_level\": a[\"first_level_beating_2^n\"],\n            \"anthropic_log10_log10_clauses\": round(a[\"log10_log10_min_clauses\"], 1),\n            \"openai_interp_crossover_log10_n\": 2390,\n            \"openai_certified_log2_n_plus_m\": \"1.03e9\"}]\ndump(\"summary.json\", summary)\nprint(\"wrote\", sorted(os.listdir(OUT)))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "results.json from bench.py (seed 0)"
+  }
+ ]
+}

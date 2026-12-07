@@ -1,0 +1,886 @@
+{
+ "rows": [
+  {
+   "key": "threshold-bruteforce-4",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 4,
+   "mean_ms": 0.0048,
+   "min_ms": 0.0035,
+   "max_ms": 0.0072,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-4",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 4,
+   "mean_ms": 0.0198,
+   "min_ms": 0.0176,
+   "max_ms": 0.0222,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-4",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 4,
+   "mean_ms": 0.1063,
+   "min_ms": 0.0986,
+   "max_ms": 0.1213,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-4",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 4,
+   "mean_ms": 0.9831,
+   "min_ms": 0.8931,
+   "max_ms": 1.1351,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_split-4",
+   "family": "threshold",
+   "solver": "OpenAI split",
+   "n": 4,
+   "mean_ms": 2000.6914,
+   "min_ms": 1883.5659,
+   "max_ms": 2139.3397,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-6",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 6,
+   "mean_ms": 0.0088,
+   "min_ms": 0.0064,
+   "max_ms": 0.0122,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-6",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 6,
+   "mean_ms": 0.0378,
+   "min_ms": 0.0352,
+   "max_ms": 0.0413,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-6",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 6,
+   "mean_ms": 0.2252,
+   "min_ms": 0.2123,
+   "max_ms": 0.2477,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-6",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 6,
+   "mean_ms": 4.5835,
+   "min_ms": 3.654,
+   "max_ms": 5.4231,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-8",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 8,
+   "mean_ms": 0.0111,
+   "min_ms": 0.0088,
+   "max_ms": 0.0137,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-8",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 8,
+   "mean_ms": 0.0567,
+   "min_ms": 0.0488,
+   "max_ms": 0.0608,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-8",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 8,
+   "mean_ms": 0.585,
+   "min_ms": 0.5707,
+   "max_ms": 0.6007,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-8",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 8,
+   "mean_ms": 19.654,
+   "min_ms": 17.6442,
+   "max_ms": 22.6342,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-10",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 10,
+   "mean_ms": 0.0192,
+   "min_ms": 0.0165,
+   "max_ms": 0.0209,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-10",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 10,
+   "mean_ms": 0.0825,
+   "min_ms": 0.0738,
+   "max_ms": 0.099,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-10",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 10,
+   "mean_ms": 1.9624,
+   "min_ms": 1.8951,
+   "max_ms": 2.0032,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-10",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 10,
+   "mean_ms": 91.3046,
+   "min_ms": 86.5465,
+   "max_ms": 96.1888,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-12",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 12,
+   "mean_ms": 0.0392,
+   "min_ms": 0.0306,
+   "max_ms": 0.0526,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-12",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 12,
+   "mean_ms": 0.1326,
+   "min_ms": 0.127,
+   "max_ms": 0.1405,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-12",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 12,
+   "mean_ms": 8.1166,
+   "min_ms": 8.0281,
+   "max_ms": 8.2535,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-12",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 12,
+   "mean_ms": 475.7772,
+   "min_ms": 380.6059,
+   "max_ms": 532.5808,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-14",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 14,
+   "mean_ms": 0.0903,
+   "min_ms": 0.0801,
+   "max_ms": 0.1047,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-14",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 14,
+   "mean_ms": 0.1522,
+   "min_ms": 0.138,
+   "max_ms": 0.1802,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-14",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 14,
+   "mean_ms": 30.1744,
+   "min_ms": 28.6082,
+   "max_ms": 31.318,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-14",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 14,
+   "mean_ms": 1770.2861,
+   "min_ms": 1367.3246,
+   "max_ms": 2108.4379,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-16",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 16,
+   "mean_ms": 0.2996,
+   "min_ms": 0.2713,
+   "max_ms": 0.3535,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-16",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 16,
+   "mean_ms": 0.3187,
+   "min_ms": 0.2732,
+   "max_ms": 0.3552,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-16",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 16,
+   "mean_ms": 125.7575,
+   "min_ms": 117.7668,
+   "max_ms": 130.5287,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-openai_naive-16",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "n": 16,
+   "mean_ms": 8104.0783,
+   "min_ms": 7086.7448,
+   "max_ms": 9400.6121,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-18",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 18,
+   "mean_ms": 1.3845,
+   "min_ms": 1.2082,
+   "max_ms": 1.6191,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-18",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 18,
+   "mean_ms": 0.3164,
+   "min_ms": 0.2203,
+   "max_ms": 0.4079,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-18",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 18,
+   "mean_ms": 483.2136,
+   "min_ms": 460.409,
+   "max_ms": 516.1206,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-20",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 20,
+   "mean_ms": 5.0829,
+   "min_ms": 4.994,
+   "max_ms": 5.2071,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-20",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 20,
+   "mean_ms": 0.4403,
+   "min_ms": 0.3377,
+   "max_ms": 0.5511,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-20",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 20,
+   "mean_ms": 1814.8182,
+   "min_ms": 1710.04,
+   "max_ms": 1943.4462,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-bruteforce-22",
+   "family": "threshold",
+   "solver": "Brute force",
+   "n": 22,
+   "mean_ms": 21.6778,
+   "min_ms": 21.2861,
+   "max_ms": 22.455,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-dpll-22",
+   "family": "threshold",
+   "solver": "DPLL",
+   "n": 22,
+   "mean_ms": 0.6141,
+   "min_ms": 0.5779,
+   "max_ms": 0.6763,
+   "exact": "yes"
+  },
+  {
+   "key": "threshold-anthropic_level0-22",
+   "family": "threshold",
+   "solver": "Anthropic level 0",
+   "n": 22,
+   "mean_ms": 6697.9976,
+   "min_ms": 6522.3065,
+   "max_ms": 6894.6792,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-4",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 4,
+   "mean_ms": 0.0033,
+   "min_ms": 0.0018,
+   "max_ms": 0.0059,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-4",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 4,
+   "mean_ms": 0.007,
+   "min_ms": 0.0065,
+   "max_ms": 0.0076,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-4",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 4,
+   "mean_ms": 0.0373,
+   "min_ms": 0.0315,
+   "max_ms": 0.0476,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-4",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 4,
+   "mean_ms": 0.0943,
+   "min_ms": 0.0825,
+   "max_ms": 0.1095,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-4",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 4,
+   "mean_ms": 0.1339,
+   "min_ms": 0.1263,
+   "max_ms": 0.1452,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-6",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 6,
+   "mean_ms": 0.0045,
+   "min_ms": 0.0033,
+   "max_ms": 0.0065,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-6",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 6,
+   "mean_ms": 0.0138,
+   "min_ms": 0.0122,
+   "max_ms": 0.016,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-6",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 6,
+   "mean_ms": 0.0651,
+   "min_ms": 0.063,
+   "max_ms": 0.068,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-6",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 6,
+   "mean_ms": 0.3839,
+   "min_ms": 0.2727,
+   "max_ms": 0.4745,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-6",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 6,
+   "mean_ms": 0.8285,
+   "min_ms": 0.2611,
+   "max_ms": 1.168,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-8",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 8,
+   "mean_ms": 0.0059,
+   "min_ms": 0.0048,
+   "max_ms": 0.0076,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-8",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 8,
+   "mean_ms": 0.0235,
+   "min_ms": 0.022,
+   "max_ms": 0.0251,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-8",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 8,
+   "mean_ms": 0.1708,
+   "min_ms": 0.1165,
+   "max_ms": 0.2028,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-8",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 8,
+   "mean_ms": 2.2679,
+   "min_ms": 2.0554,
+   "max_ms": 2.6516,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-8",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 8,
+   "mean_ms": 9.9531,
+   "min_ms": 6.2631,
+   "max_ms": 12.227,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-10",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 10,
+   "mean_ms": 0.0086,
+   "min_ms": 0.0069,
+   "max_ms": 0.011,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-10",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 10,
+   "mean_ms": 0.0578,
+   "min_ms": 0.0512,
+   "max_ms": 0.0662,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-10",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 10,
+   "mean_ms": 1.4549,
+   "min_ms": 1.348,
+   "max_ms": 1.5835,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-10",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 10,
+   "mean_ms": 11.0523,
+   "min_ms": 9.4977,
+   "max_ms": 13.9336,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-10",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 10,
+   "mean_ms": 47.1064,
+   "min_ms": 16.6006,
+   "max_ms": 93.1054,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-12",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 12,
+   "mean_ms": 0.0173,
+   "min_ms": 0.0144,
+   "max_ms": 0.0214,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-12",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 12,
+   "mean_ms": 0.0943,
+   "min_ms": 0.0677,
+   "max_ms": 0.117,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-12",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 12,
+   "mean_ms": 3.387,
+   "min_ms": 0.8298,
+   "max_ms": 6.1772,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-12",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 12,
+   "mean_ms": 53.6408,
+   "min_ms": 43.2421,
+   "max_ms": 65.7298,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-12",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 12,
+   "mean_ms": 359.6328,
+   "min_ms": 145.4257,
+   "max_ms": 743.1141,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-14",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 14,
+   "mean_ms": 0.0369,
+   "min_ms": 0.0312,
+   "max_ms": 0.0447,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-14",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 14,
+   "mean_ms": 0.1926,
+   "min_ms": 0.169,
+   "max_ms": 0.2389,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-14",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 14,
+   "mean_ms": 14.018,
+   "min_ms": 6.6585,
+   "max_ms": 27.7633,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-14",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 14,
+   "mean_ms": 281.0902,
+   "min_ms": 276.3973,
+   "max_ms": 285.6449,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-14",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 14,
+   "mean_ms": 3604.0563,
+   "min_ms": 1067.1495,
+   "max_ms": 8266.3852,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-16",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 16,
+   "mean_ms": 0.1196,
+   "min_ms": 0.1084,
+   "max_ms": 0.1382,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-16",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 16,
+   "mean_ms": 0.2125,
+   "min_ms": 0.1589,
+   "max_ms": 0.269,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-16",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 16,
+   "mean_ms": 23.905,
+   "min_ms": 14.426,
+   "max_ms": 29.4525,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-16",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 16,
+   "mean_ms": 1430.4867,
+   "min_ms": 1273.4727,
+   "max_ms": 1571.3328,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_split-16",
+   "family": "sparse",
+   "solver": "OpenAI split",
+   "n": 16,
+   "mean_ms": 25888.1002,
+   "min_ms": 13144.3048,
+   "max_ms": 42161.2454,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-18",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 18,
+   "mean_ms": 0.5213,
+   "min_ms": 0.495,
+   "max_ms": 0.5589,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-18",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 18,
+   "mean_ms": 0.5357,
+   "min_ms": 0.1912,
+   "max_ms": 0.8447,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-18",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 18,
+   "mean_ms": 61.0711,
+   "min_ms": 29.6914,
+   "max_ms": 120.8572,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-openai_naive-18",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "n": 18,
+   "mean_ms": 6551.4282,
+   "min_ms": 4595.212,
+   "max_ms": 8774.0354,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-20",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 20,
+   "mean_ms": 2.0161,
+   "min_ms": 1.8851,
+   "max_ms": 2.2108,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-20",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 20,
+   "mean_ms": 0.7841,
+   "min_ms": 0.5778,
+   "max_ms": 1.1028,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-20",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 20,
+   "mean_ms": 146.5182,
+   "min_ms": 60.7317,
+   "max_ms": 245.635,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-bruteforce-22",
+   "family": "sparse",
+   "solver": "Brute force",
+   "n": 22,
+   "mean_ms": 8.1298,
+   "min_ms": 7.6775,
+   "max_ms": 8.5213,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-22",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 22,
+   "mean_ms": 1.7117,
+   "min_ms": 1.2571,
+   "max_ms": 2.415,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-22",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 22,
+   "mean_ms": 866.5721,
+   "min_ms": 538.8428,
+   "max_ms": 1047.137,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-24",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 24,
+   "mean_ms": 1.9633,
+   "min_ms": 1.511,
+   "max_ms": 2.5263,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-24",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 24,
+   "mean_ms": 2940.8295,
+   "min_ms": 265.5871,
+   "max_ms": 7945.6805,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-dpll-26",
+   "family": "sparse",
+   "solver": "DPLL",
+   "n": 26,
+   "mean_ms": 5.4601,
+   "min_ms": 4.6887,
+   "max_ms": 6.7553,
+   "exact": "yes"
+  },
+  {
+   "key": "sparse-anthropic_level0-26",
+   "family": "sparse",
+   "solver": "Anthropic level 0",
+   "n": 26,
+   "mean_ms": 7328.3226,
+   "min_ms": 4455.225,
+   "max_ms": 8958.8589,
+   "exact": "yes"
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_perf_data.py",
+   "value": "\"\"\"Export perf_results.json and a fresh run of the performance tests as JSON files for the results page.\nEach file is {rows, meta}; meta carries this script's text so readers can see how the rows were made.\n\n    python3 export_perf_data.py      # writes dashboard_data/perf_*.json\n\"\"\"\nimport json\nimport os\nimport time\nimport unittest\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = os.path.join(HERE, \"dashboard_data\")\nCODE = open(os.path.abspath(__file__)).read()\nR = json.load(open(os.path.join(HERE, \"perf_results.json\")))\nLABEL = {\"bruteforce\": \"Brute force\", \"dpll\": \"DPLL\", \"anthropic_level0\": \"Anthropic level 0\",\n         \"openai_naive\": \"OpenAI naive\", \"openai_split\": \"OpenAI split\"}\n\n\ndef dump(name, rows, inp):\n    os.makedirs(OUT, exist_ok=True)\n    meta = [{\"label\": \"export_perf_data.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inp}]\n    with open(os.path.join(OUT, name), \"w\") as fh:\n        json.dump({\"rows\": rows, \"meta\": meta}, fh, indent=1)\n\n\ntimings, stops = [], []\nfor r in R[\"rows\"]:\n    if r[\"skipped\"]:\n        stops.append({\"key\": f\"{r['family']}-{r['solver']}\", \"family\": r[\"family\"], \"solver\": LABEL[r[\"solver\"]],\n                      \"stopped_at_n\": r[\"n\"], \"reason\": r[\"reason\"]})\n    else:\n        timings.append({\"key\": f\"{r['family']}-{r['solver']}-{r['n']}\", \"family\": r[\"family\"],\n                        \"solver\": LABEL[r[\"solver\"]], \"n\": r[\"n\"], \"mean_ms\": round(r[\"mean_s\"] * 1000, 4),\n                        \"min_ms\": round(r[\"min_s\"] * 1000, 4), \"max_ms\": round(r[\"max_s\"] * 1000, 4),\n                        \"exact\": \"yes\" if r[\"ok\"] else \"no\"})\ndump(\"perf_timings.json\", timings, \"perf_results.json from perf_bench.py (full sweep, 3 instances per size)\")\ndump(\"perf_stops.json\", stops, \"perf_results.json from perf_bench.py\")\n\nfits = []\nfor fam, d in R[\"fits\"].items():\n    for s, (base, k) in d.items():\n        fits.append({\"key\": f\"{fam}-{s}\", \"family\": fam, \"solver\": LABEL[s],\n                     \"base\": round(base, 3) if base else None, \"points\": k})\ndump(\"perf_fits.json\", fits, \"perf_results.json from perf_bench.py (least-squares fit of log2 time on n, points >= 1 ms)\")\n\nclique = [{\"trial\": c[\"trial\"], \"level0_ms\": round(c[\"level0_s\"] * 1000, 2), \"level1_ms\": round(c[\"level1_s\"] * 1000, 2),\n           \"level0_edge_bits\": c[\"level0_edge_bits\"], \"level1_edge_bits\": c[\"level1_edge_bits\"],\n           \"same_value\": \"yes\" if c[\"ok\"] else \"no\"} for c in R[\"clique_level\"]]\ndump(\"perf_clique.json\", clique, \"perf_results.json from perf_bench.py (clique_level_benchmark)\")\n\n# run the performance test suite and record each result\nsuite = unittest.defaultTestLoader.loadTestsFromName(\"test_perf\")\ntests = []\n\n\nclass Rec(unittest.TextTestResult):\n    def startTest(self, test):\n        self._t0 = time.perf_counter()\n        super().startTest(test)\n\n    def _rec(self, test, status):\n        tid = test.id().split(\".\")\n        doc = (test._testMethodDoc or \"\").strip().split(\"\\n\")[0]\n        tests.append({\"key\": tid[-1], \"group\": tid[-2], \"test\": tid[-1].removeprefix(\"test_\").replace(\"_\", \" \"),\n                      \"status\": status, \"seconds\": round(time.perf_counter() - self._t0, 2), \"note\": doc})\n\n    def addSuccess(self, test):\n        super().addSuccess(test)\n        self._rec(test, \"pass\")\n\n    def addFailure(self, test, err):\n        super().addFailure(test, err)\n        self._rec(test, \"fail\")\n\n    def addError(self, test, err):\n        super().addError(test, err)\n        self._rec(test, \"error\")\n\n\nunittest.TextTestRunner(resultclass=Rec, verbosity=0, stream=open(os.devnull, \"w\")).run(suite)\ndump(\"perf_tests.json\", tests, \"python3 -m unittest test_perf (run by this script)\")\nprint(\"wrote\", sorted(f for f in os.listdir(OUT) if f.startswith(\"perf_\")), \"|\",\n      sum(t[\"status\"] == \"pass\" for t in tests), \"/\", len(tests), \"tests pass\")\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "perf_results.json from perf_bench.py (full sweep, 3 instances per size)"
+  }
+ ]
+}

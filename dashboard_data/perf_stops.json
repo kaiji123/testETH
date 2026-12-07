@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "key": "threshold-openai_split",
+   "family": "threshold",
+   "solver": "OpenAI split",
+   "stopped_at_n": 6,
+   "reason": "predicted work 2^28.0 > 2^23"
+  },
+  {
+   "key": "threshold-openai_naive",
+   "family": "threshold",
+   "solver": "OpenAI naive",
+   "stopped_at_n": 18,
+   "reason": "predicted work 2^24.0 > 2^23"
+  },
+  {
+   "key": "sparse-openai_naive",
+   "family": "sparse",
+   "solver": "OpenAI naive",
+   "stopped_at_n": 20,
+   "reason": "predicted work 2^24.2 > 2^23"
+  },
+  {
+   "key": "sparse-bruteforce",
+   "family": "sparse",
+   "solver": "Brute force",
+   "stopped_at_n": 24,
+   "reason": "predicted work 2^24.0 > 2^23"
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_perf_data.py",
+   "value": "\"\"\"Export perf_results.json and a fresh run of the performance tests as JSON files for the results page.\nEach file is {rows, meta}; meta carries this script's text so readers can see how the rows were made.\n\n    python3 export_perf_data.py      # writes dashboard_data/perf_*.json\n\"\"\"\nimport json\nimport os\nimport time\nimport unittest\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = os.path.join(HERE, \"dashboard_data\")\nCODE = open(os.path.abspath(__file__)).read()\nR = json.load(open(os.path.join(HERE, \"perf_results.json\")))\nLABEL = {\"bruteforce\": \"Brute force\", \"dpll\": \"DPLL\", \"anthropic_level0\": \"Anthropic level 0\",\n         \"openai_naive\": \"OpenAI naive\", \"openai_split\": \"OpenAI split\"}\n\n\ndef dump(name, rows, inp):\n    os.makedirs(OUT, exist_ok=True)\n    meta = [{\"label\": \"export_perf_data.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inp}]\n    with open(os.path.join(OUT, name), \"w\") as fh:\n        json.dump({\"rows\": rows, \"meta\": meta}, fh, indent=1)\n\n\ntimings, stops = [], []\nfor r in R[\"rows\"]:\n    if r[\"skipped\"]:\n        stops.append({\"key\": f\"{r['family']}-{r['solver']}\", \"family\": r[\"family\"], \"solver\": LABEL[r[\"solver\"]],\n                      \"stopped_at_n\": r[\"n\"], \"reason\": r[\"reason\"]})\n    else:\n        timings.append({\"key\": f\"{r['family']}-{r['solver']}-{r['n']}\", \"family\": r[\"family\"],\n                        \"solver\": LABEL[r[\"solver\"]], \"n\": r[\"n\"], \"mean_ms\": round(r[\"mean_s\"] * 1000, 4),\n                        \"min_ms\": round(r[\"min_s\"] * 1000, 4), \"max_ms\": round(r[\"max_s\"] * 1000, 4),\n                        \"exact\": \"yes\" if r[\"ok\"] else \"no\"})\ndump(\"perf_timings.json\", timings, \"perf_results.json from perf_bench.py (full sweep, 3 instances per size)\")\ndump(\"perf_stops.json\", stops, \"perf_results.json from perf_bench.py\")\n\nfits = []\nfor fam, d in R[\"fits\"].items():\n    for s, (base, k) in d.items():\n        fits.append({\"key\": f\"{fam}-{s}\", \"family\": fam, \"solver\": LABEL[s],\n                     \"base\": round(base, 3) if base else None, \"points\": k})\ndump(\"perf_fits.json\", fits, \"perf_results.json from perf_bench.py (least-squares fit of log2 time on n, points >= 1 ms)\")\n\nclique = [{\"trial\": c[\"trial\"], \"level0_ms\": round(c[\"level0_s\"] * 1000, 2), \"level1_ms\": round(c[\"level1_s\"] * 1000, 2),\n           \"level0_edge_bits\": c[\"level0_edge_bits\"], \"level1_edge_bits\": c[\"level1_edge_bits\"],\n           \"same_value\": \"yes\" if c[\"ok\"] else \"no\"} for c in R[\"clique_level\"]]\ndump(\"perf_clique.json\", clique, \"perf_results.json from perf_bench.py (clique_level_benchmark)\")\n\n# run the performance test suite and record each result\nsuite = unittest.defaultTestLoader.loadTestsFromName(\"test_perf\")\ntests = []\n\n\nclass Rec(unittest.TextTestResult):\n    def startTest(self, test):\n        self._t0 = time.perf_counter()\n        super().startTest(test)\n\n    def _rec(self, test, status):\n        tid = test.id().split(\".\")\n        doc = (test._testMethodDoc or \"\").strip().split(\"\\n\")[0]\n        tests.append({\"key\": tid[-1], \"group\": tid[-2], \"test\": tid[-1].removeprefix(\"test_\").replace(\"_\", \" \"),\n                      \"status\": status, \"seconds\": round(time.perf_counter() - self._t0, 2), \"note\": doc})\n\n    def addSuccess(self, test):\n        super().addSuccess(test)\n        self._rec(test, \"pass\")\n\n    def addFailure(self, test, err):\n        super().addFailure(test, err)\n        self._rec(test, \"fail\")\n\n    def addError(self, test, err):\n        super().addError(test, err)\n        self._rec(test, \"error\")\n\n\nunittest.TextTestRunner(resultclass=Rec, verbosity=0, stream=open(os.devnull, \"w\")).run(suite)\ndump(\"perf_tests.json\", tests, \"python3 -m unittest test_perf (run by this script)\")\nprint(\"wrote\", sorted(f for f in os.listdir(OUT) if f.startswith(\"perf_\")), \"|\",\n      sum(t[\"status\"] == \"pass\" for t in tests), \"/\", len(tests), \"tests pass\")\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "perf_results.json from perf_bench.py"
+  }
+ ]
+}

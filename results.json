@@ -1,0 +1,437 @@
+{
+ "anthropic_checks": [
+  {
+   "test": "A1 eight-square identity",
+   "cases": 4096,
+   "failures": 0,
+   "pass": true
+  },
+  {
+   "test": "A2 block identity t=1",
+   "cases": 4096,
+   "failures": 0,
+   "pass": true
+  },
+  {
+   "test": "A2 block identity t=2",
+   "cases": 20000,
+   "failures": 0,
+   "pass": true
+  },
+  {
+   "test": "A3 cost of A_0, rows merged",
+   "rank": 8,
+   "bits_needed>=": 3,
+   "claimed_bits": 3,
+   "pass": true
+  },
+  {
+   "test": "A3 cost of A_0, cols merged",
+   "rank": 64,
+   "bits_needed>=": 6,
+   "claimed_bits": 6,
+   "pass": true
+  },
+  {
+   "test": "A3 cost of A_1, rows merged",
+   "rank": 64,
+   "bits_needed>=": 6,
+   "claimed_bits": 6,
+   "pass": true
+  },
+  {
+   "test": "A3 cost of A_1, cols merged",
+   "rank": 8,
+   "bits_needed>=": 3,
+   "claimed_bits": 3,
+   "pass": true
+  },
+  {
+   "test": "A3 rows-cost + cols-cost of A_0 (claim <= 11t = 11; diagonals were 12)",
+   "measured_sum": 9,
+   "pass": true
+  },
+  {
+   "test": "A3 rows-cost + cols-cost of A_1 (claim <= 11t = 11; diagonals were 12)",
+   "measured_sum": 9,
+   "pass": true
+  },
+  {
+   "test": "A4 network Z == #SAT (n=5, m=4)",
+   "Z*2^(n-occ)": 17,
+   "bruteforce": 17,
+   "edge_bits": 7,
+   "pass": true
+  },
+  {
+   "test": "A4 network Z == #SAT (n=6, m=5)",
+   "Z*2^(n-occ)": 34,
+   "bruteforce": 34,
+   "edge_bits": 9,
+   "pass": true
+  },
+  {
+   "test": "A4 network Z == #SAT (n=7, m=6)",
+   "Z*2^(n-occ)": 44,
+   "bruteforce": 44,
+   "edge_bits": 12,
+   "pass": true
+  },
+  {
+   "test": "A5 one grid level, 2x2, random integer W (trial 0)",
+   "Z_direct": -417,
+   "(Z_row+Z_col)/2": "-417",
+   "bits_between_halves_before": 12,
+   "bits_after_merge": 9,
+   "pass": true
+  },
+  {
+   "test": "A5 one grid level, 2x2, random integer W (trial 1)",
+   "Z_direct": -11745,
+   "(Z_row+Z_col)/2": "-11745",
+   "bits_between_halves_before": 12,
+   "bits_after_merge": 9,
+   "pass": true
+  },
+  {
+   "test": "A5 one grid level, 2x2, random integer W (trial 2)",
+   "Z_direct": 6584,
+   "(Z_row+Z_col)/2": "6584",
+   "bits_between_halves_before": 12,
+   "bits_after_merge": 9,
+   "pass": true
+  }
+ ],
+ "anthropic_levels": [
+  {
+   "level": 0,
+   "log10_K_l": 1.8,
+   "e_l": 0.5
+  },
+  {
+   "level": 1,
+   "log10_K_l": 29.9,
+   "e_l": 0.5052
+  },
+  {
+   "level": 2,
+   "log10_K_l": 478.6,
+   "e_l": 0.4631
+  },
+  {
+   "level": 3,
+   "log10_K_l": 7658.6,
+   "e_l": 0.4245
+  },
+  {
+   "level": 4,
+   "log10_K_l": 122538.9,
+   "e_l": 0.3891
+  },
+  {
+   "level": 5,
+   "log10_K_l": 1960623.3,
+   "e_l": 0.3567
+  }
+ ],
+ "openai_checks": [
+  {
+   "test": "O1 worked example H(T)",
+   "H(T)_coeffs": [
+    "5",
+    "-2"
+   ],
+   "expected": [
+    "5",
+    "-2"
+   ],
+   "H(0)": 5,
+   "pass": true
+  },
+  {
+   "test": "O2-O4 n=6 m=12",
+   "#F": 14,
+   "H(0)": 14,
+   "H(1)_direct": 16,
+   "H(1)_split_product": 16,
+   "rewired_occurrences": 11,
+   "deg_H": 4,
+   "derivatives_needed_at_T=1": 4,
+   "pass": true
+  },
+  {
+   "test": "O2-O4 n=8 m=16",
+   "#F": 28,
+   "H(0)": 28,
+   "H(1)_direct": 24,
+   "H(1)_split_product": 24,
+   "rewired_occurrences": 12,
+   "deg_H": 6,
+   "derivatives_needed_at_T=1": 6,
+   "pass": true
+  },
+  {
+   "test": "O2-O4 n=10 m=22",
+   "#F": 32,
+   "H(0)": 32,
+   "H(1)_direct": 16,
+   "H(1)_split_product": 16,
+   "rewired_occurrences": 19,
+   "deg_H": 8,
+   "derivatives_needed_at_T=1": 8,
+   "pass": true
+  },
+  {
+   "test": "O2-O4 n=12 m=26",
+   "#F": 189,
+   "H(0)": 189,
+   "H(1)_direct": 198,
+   "H(1)_split_product": 198,
+   "rewired_occurrences": 22,
+   "deg_H": 9,
+   "derivatives_needed_at_T=1": 9,
+   "pass": true
+  }
+ ],
+ "timings": {
+  "bruteforce": [
+   {
+    "n": 10,
+    "sec": 1.6944333765422925e-05,
+    "counts": [
+     18,
+     6,
+     4
+    ]
+   },
+   {
+    "n": 12,
+    "sec": 3.425000007458342e-05,
+    "counts": [
+     11,
+     8,
+     0
+    ]
+   },
+   {
+    "n": 14,
+    "sec": 8.463900060936187e-05,
+    "counts": [
+     10,
+     25,
+     0
+    ]
+   },
+   {
+    "n": 16,
+    "sec": 0.0002709026666707359,
+    "counts": [
+     5,
+     5,
+     0
+    ]
+   },
+   {
+    "n": 18,
+    "sec": 0.0013302639987765967,
+    "counts": [
+     0,
+     10,
+     0
+    ]
+   },
+   {
+    "n": 20,
+    "sec": 0.005070249999941249,
+    "counts": [
+     6,
+     34,
+     21
+    ]
+   },
+   {
+    "n": 22,
+    "sec": 0.020574930666043656,
+    "counts": [
+     0,
+     0,
+     31
+    ]
+   },
+   {
+    "n": 24,
+    "sec": 0.09299273633344758,
+    "counts": [
+     43,
+     0,
+     16
+    ]
+   }
+  ],
+  "dpll": [
+   {
+    "n": 10,
+    "sec": 0.00010704166682747503,
+    "counts": [
+     18,
+     6,
+     4
+    ]
+   },
+   {
+    "n": 15,
+    "sec": 0.00019805566747284806,
+    "counts": [
+     0,
+     12,
+     1
+    ]
+   },
+   {
+    "n": 20,
+    "sec": 0.00042437499966278364,
+    "counts": [
+     6,
+     34,
+     21
+    ]
+   },
+   {
+    "n": 25,
+    "sec": 0.0006713196671626065,
+    "counts": [
+     17,
+     0,
+     0
+    ]
+   },
+   {
+    "n": 30,
+    "sec": 0.0013713193341876224,
+    "counts": [
+     0,
+     0,
+     116
+    ]
+   },
+   {
+    "n": 35,
+    "sec": 0.0022569579996343236,
+    "counts": [
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "n": 40,
+    "sec": 0.004729444334467796,
+    "counts": [
+     6,
+     274,
+     0
+    ]
+   },
+   {
+    "n": 45,
+    "sec": 0.007583583666322132,
+    "counts": [
+     0,
+     0,
+     92
+    ]
+   }
+  ]
+ },
+ "fitted_base": {
+  "bruteforce": 1.8808851290077722,
+  "dpll": 1.1302289276768978
+ },
+ "counters_agree": true,
+ "anthropic_cost": {
+  "first_level_beating_2^n": 31,
+  "e_l": 0.03713758671542537,
+  "exponent_vs_n": 0.9492367164462725,
+  "log10_log10_min_clauses": 38.50260370851269,
+  "paper_own_statement": "Main Theorem: no improvement over 2^n unless n > 10^10 (bound in n), n > 10^10000 (m = 5n)"
+ },
+ "openai_cost": [
+  {
+   "n": "10^1",
+   "headline_ratio_C=1": 0.5496359127214903,
+   "interp_ratio_C=1": 0.45841418428319664,
+   "headline_ratio_C=3": 1.648907738164471,
+   "design_groups_r": 2.1814333724504156
+  },
+  {
+   "n": "10^2",
+   "headline_ratio_C=1": 0.7116513528634898,
+   "interp_ratio_C=1": 1.086819446771751,
+   "headline_ratio_C=3": 2.1349540585904694,
+   "design_groups_r": 0.9201160348854299
+  },
+  {
+   "n": "10^3",
+   "headline_ratio_C=1": 0.735332152540646,
+   "interp_ratio_C=1": 1.4211358122868445,
+   "headline_ratio_C=3": 2.205996457621938,
+   "design_groups_r": 0.7036625151193912
+  },
+  {
+   "n": "10^6",
+   "headline_ratio_C=1": 0.7064425298847953,
+   "interp_ratio_C=1": 1.8549710830134731,
+   "headline_ratio_C=3": 2.119327589654386,
+   "design_groups_r": 0.5390919616792412
+  },
+  {
+   "n": "10^10",
+   "headline_ratio_C=1": 0.6536627280213507,
+   "interp_ratio_C=1": 2.0502899768068805,
+   "headline_ratio_C=3": 1.9609881840640524,
+   "design_groups_r": 0.4877358867829023
+  },
+  {
+   "n": "10^30",
+   "headline_ratio_C=1": 0.5095754665897995,
+   "interp_ratio_C=1": 2.158169215162756,
+   "headline_ratio_C=3": 1.5287263997693987,
+   "design_groups_r": 0.46335569656644654
+  },
+  {
+   "n": "10^100",
+   "headline_ratio_C=1": 0.3584490171491783,
+   "interp_ratio_C=1": 1.9496768372417856,
+   "headline_ratio_C=3": 1.075347051447535,
+   "design_groups_r": 0.5129055138259238
+  },
+  {
+   "n": "10^1000",
+   "headline_ratio_C=1": 0.1613367910458967,
+   "interp_ratio_C=1": 1.2490351883857989,
+   "headline_ratio_C=3": 0.48401037313769013,
+   "design_groups_r": 0.8006179564023
+  },
+  {
+   "n": "10^2390",
+   "headline_ratio_C=1": 0.11610521879051444,
+   "interp_ratio_C=1": 1.0000236644350382,
+   "headline_ratio_C=3": 0.3483156563715433,
+   "design_groups_r": 0.999976336124954
+  },
+  {
+   "n": "10^10000",
+   "headline_ratio_C=1": 0.06619344430262075,
+   "interp_ratio_C=1": 0.6648716326316839,
+   "headline_ratio_C=3": 0.19858033290786226,
+   "design_groups_r": 1.5040497306853302
+  },
+  {
+   "n": "10^1000000",
+   "headline_ratio_C=1": 0.009654198689032369,
+   "interp_ratio_C=1": 0.14142959885653483,
+   "headline_ratio_C=3": 0.028962596067097106,
+   "design_groups_r": 7.0706557049234995
+  }
+ ]
+}

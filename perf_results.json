@@ -1,0 +1,1832 @@
+{
+ "rows": [
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 4.806000409492602e-06,
+   "min_s": 3.5419980122242123e-06,
+   "max_s": 7.209000614238903e-06,
+   "counts": [
+    2,
+    0,
+    1
+   ],
+   "ok": true,
+   "log2_work": 4,
+   "stats": {
+    "assignments": 16
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 1.9763998958903056e-05,
+   "min_s": 1.7624999600229785e-05,
+   "max_s": 2.224999843747355e-05,
+   "counts": [
+    2,
+    0,
+    1
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 0.00010627766581213412,
+   "min_s": 9.858299745246768e-05,
+   "max_s": 0.00012129199967603199,
+   "counts": [
+    2,
+    0,
+    1
+   ],
+   "ok": true,
+   "log2_work": 4,
+   "stats": {
+    "clusters": 17,
+    "edge_bits_S": 47,
+    "shared_vars_B": 4,
+    "paper_step_model_log2": 47
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 0.0009831110000959598,
+   "min_s": 0.0008930830008466728,
+   "max_s": 0.0011350829990988132,
+   "counts": [
+    2,
+    0,
+    1
+   ],
+   "ok": true,
+   "log2_work": 8.169925001442312,
+   "stats": {
+    "points": 18,
+    "full_sums": 18,
+    "assignments": 288
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "threshold",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 2.0006914306662416,
+   "min_s": 1.8835659169999417,
+   "max_s": 2.1393397499996354,
+   "counts": [
+    2,
+    0,
+    1
+   ],
+   "ok": true,
+   "log2_work": 19.0,
+   "stats": {
+    "rewired_occurrences": 17,
+    "subsets": 131072,
+    "group_sums": 2317
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 8.833332685753703e-06,
+   "min_s": 6.4160012698266655e-06,
+   "max_s": 1.2166998203611001e-05,
+   "counts": [
+    3,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 6,
+   "stats": {
+    "assignments": 64
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 3.783300053328276e-05,
+   "min_s": 3.52080023731105e-05,
+   "max_s": 4.1250001231674105e-05,
+   "counts": [
+    3,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 0.0002251939998435167,
+   "min_s": 0.00021233300140011124,
+   "max_s": 0.0002476659974490758,
+   "counts": [
+    3,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 6,
+   "stats": {
+    "clusters": 26,
+    "edge_bits_S": 72,
+    "shared_vars_B": 6,
+    "paper_step_model_log2": 72
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 0.004583527667515834,
+   "min_s": 0.0036539579996315297,
+   "max_s": 0.005423083002824569,
+   "counts": [
+    3,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 10.70043971814109,
+   "stats": {
+    "points": 26,
+    "full_sums": 26,
+    "assignments": 1664
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "threshold",
+   "n": 6,
+   "skipped": true,
+   "reason": "predicted work 2^28.0 > 2^23"
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 1.1124998612406975e-05,
+   "min_s": 8.791997970547527e-06,
+   "max_s": 1.3749999197898433e-05,
+   "counts": [
+    2,
+    2,
+    0
+   ],
+   "ok": true,
+   "log2_work": 8,
+   "stats": {
+    "assignments": 256
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 5.665299977408722e-05,
+   "min_s": 4.875000013271347e-05,
+   "max_s": 6.075000055716373e-05,
+   "counts": [
+    2,
+    2,
+    0
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 0.000584972333551074,
+   "min_s": 0.0005707089985662606,
+   "max_s": 0.0006007080010022037,
+   "counts": [
+    2,
+    2,
+    0
+   ],
+   "ok": true,
+   "log2_work": 8,
+   "stats": {
+    "clusters": 34,
+    "edge_bits_S": 94,
+    "shared_vars_B": 8,
+    "paper_step_model_log2": 94
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 0.019653999666237116,
+   "min_s": 0.017644207997363992,
+   "max_s": 0.0226341660018079,
+   "counts": [
+    2,
+    2,
+    0
+   ],
+   "ok": true,
+   "log2_work": 13.0,
+   "stats": {
+    "points": 32,
+    "full_sums": 32,
+    "assignments": 8192
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 1.9207999381857615e-05,
+   "min_s": 1.645800148253329e-05,
+   "max_s": 2.091599890263751e-05,
+   "counts": [
+    3,
+    3,
+    1
+   ],
+   "ok": true,
+   "log2_work": 10,
+   "stats": {
+    "assignments": 1024
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 8.254166580930662e-05,
+   "min_s": 7.379200178547762e-05,
+   "max_s": 9.899999713525176e-05,
+   "counts": [
+    3,
+    3,
+    1
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 0.0019624166682964037,
+   "min_s": 0.0018950830017274711,
+   "max_s": 0.0020031670028402004,
+   "counts": [
+    3,
+    3,
+    1
+   ],
+   "ok": true,
+   "log2_work": 10,
+   "stats": {
+    "clusters": 43,
+    "edge_bits_S": 119,
+    "shared_vars_B": 10,
+    "paper_step_model_log2": 119
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 0.09130456966765148,
+   "min_s": 0.08654654199926881,
+   "max_s": 0.09618875000160187,
+   "counts": [
+    3,
+    3,
+    1
+   ],
+   "ok": true,
+   "log2_work": 15.285402218862249,
+   "stats": {
+    "points": 39,
+    "full_sums": 39,
+    "assignments": 39936
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 3.922200024438401e-05,
+   "min_s": 3.0625000363215804e-05,
+   "max_s": 5.2583000069716945e-05,
+   "counts": [
+    11,
+    3,
+    0
+   ],
+   "ok": true,
+   "log2_work": 12,
+   "stats": {
+    "assignments": 4096
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.00013263833413172202,
+   "min_s": 0.00012695800251094624,
+   "max_s": 0.00014054100029170513,
+   "counts": [
+    11,
+    3,
+    0
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.008116639000945725,
+   "min_s": 0.008028083000681363,
+   "max_s": 0.008253500000137137,
+   "counts": [
+    11,
+    3,
+    0
+   ],
+   "ok": true,
+   "log2_work": 12,
+   "stats": {
+    "clusters": 51,
+    "edge_bits_S": 141,
+    "shared_vars_B": 12,
+    "paper_step_model_log2": 141
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.47577718033304944,
+   "min_s": 0.38060591599787585,
+   "max_s": 0.5325807500012161,
+   "counts": [
+    11,
+    3,
+    0
+   ],
+   "ok": true,
+   "log2_work": 17.523561956057012,
+   "stats": {
+    "points": 43,
+    "full_sums": 43,
+    "assignments": 176128
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 9.03336658666376e-05,
+   "min_s": 8.008399890968576e-05,
+   "max_s": 0.00010466700041433796,
+   "counts": [
+    1,
+    11,
+    5
+   ],
+   "ok": true,
+   "log2_work": 14,
+   "stats": {
+    "assignments": 16384
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 0.00015223599984892644,
+   "min_s": 0.0001380419998895377,
+   "max_s": 0.00018016600006376393,
+   "counts": [
+    1,
+    11,
+    5
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 0.030174416998003533,
+   "min_s": 0.028608249998796964,
+   "max_s": 0.031317958997533424,
+   "counts": [
+    1,
+    11,
+    5
+   ],
+   "ok": true,
+   "log2_work": 14,
+   "stats": {
+    "clusters": 60,
+    "edge_bits_S": 166,
+    "shared_vars_B": 14,
+    "paper_step_model_log2": 166
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 1.7702860553339026,
+   "min_s": 1.3673245829995722,
+   "max_s": 2.1084378750019823,
+   "counts": [
+    1,
+    11,
+    5
+   ],
+   "ok": true,
+   "log2_work": 19.614709844115207,
+   "stats": {
+    "points": 47,
+    "full_sums": 47,
+    "assignments": 770048
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.0002995556666670988,
+   "min_s": 0.000271332999545848,
+   "max_s": 0.00035349999961908907,
+   "counts": [
+    9,
+    8,
+    32
+   ],
+   "ok": true,
+   "log2_work": 16,
+   "stats": {
+    "assignments": 65536
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.0003187499993752378,
+   "min_s": 0.00027320799927110784,
+   "max_s": 0.00035524999839253724,
+   "counts": [
+    9,
+    8,
+    32
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.12575745800010432,
+   "min_s": 0.11776679100148613,
+   "max_s": 0.13052874999993946,
+   "counts": [
+    9,
+    8,
+    32
+   ],
+   "ok": true,
+   "log2_work": 16,
+   "stats": {
+    "clusters": 64,
+    "edge_bits_S": 185,
+    "shared_vars_B": 16,
+    "paper_step_model_log2": 185
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 8.10407825000099,
+   "min_s": 7.086744791999081,
+   "max_s": 9.400612125002226,
+   "counts": [
+    9,
+    8,
+    32
+   ],
+   "ok": true,
+   "log2_work": 21.857980995127573,
+   "stats": {
+    "points": 57,
+    "full_sums": 57,
+    "assignments": 3735552
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.0013845416676000848,
+   "min_s": 0.0012082499997632112,
+   "max_s": 0.0016190830028790515,
+   "counts": [
+    2,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 18,
+   "stats": {
+    "assignments": 262144
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.00031636099932560075,
+   "min_s": 0.00022029200044926256,
+   "max_s": 0.00040787499892758206,
+   "counts": [
+    2,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.4832135553333501,
+   "min_s": 0.46040904199981014,
+   "max_s": 0.516120582997246,
+   "counts": [
+    2,
+    0,
+    0
+   ],
+   "ok": true,
+   "log2_work": 18,
+   "stats": {
+    "clusters": 64,
+    "edge_bits_S": 210,
+    "shared_vars_B": 18,
+    "paper_step_model_log2": 210
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "threshold",
+   "n": 18,
+   "skipped": true,
+   "reason": "predicted work 2^24.0 > 2^23"
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 0.0050829306662005065,
+   "min_s": 0.0049939580021600705,
+   "max_s": 0.005207083999266615,
+   "counts": [
+    0,
+    32,
+    80
+   ],
+   "ok": true,
+   "log2_work": 20,
+   "stats": {
+    "assignments": 1048576
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 0.0004403193330896708,
+   "min_s": 0.00033770799927879125,
+   "max_s": 0.0005511249983101152,
+   "counts": [
+    0,
+    32,
+    80
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 1.8148182223315719,
+   "min_s": 1.7100400409981376,
+   "max_s": 1.9434462089993758,
+   "counts": [
+    0,
+    32,
+    80
+   ],
+   "ok": true,
+   "log2_work": 20,
+   "stats": {
+    "clusters": 64,
+    "edge_bits_S": 226,
+    "shared_vars_B": 20,
+    "paper_step_model_log2": 226
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "threshold",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 0.021677791666055175,
+   "min_s": 0.021286125000187894,
+   "max_s": 0.02245499999844469,
+   "counts": [
+    5,
+    113,
+    45
+   ],
+   "ok": true,
+   "log2_work": 22,
+   "stats": {
+    "assignments": 4194304
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "threshold",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 0.0006141250002353141,
+   "min_s": 0.0005778750019089784,
+   "max_s": 0.0006763339988538064,
+   "counts": [
+    5,
+    113,
+    45
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "threshold",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 6.697997569665556,
+   "min_s": 6.522306499999104,
+   "max_s": 6.89467920899915,
+   "counts": [
+    5,
+    113,
+    45
+   ],
+   "ok": true,
+   "log2_work": 22,
+   "stats": {
+    "clusters": 64,
+    "edge_bits_S": 247,
+    "shared_vars_B": 22,
+    "paper_step_model_log2": 247
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 3.2773338413486877e-06,
+   "min_s": 1.8329992599319667e-06,
+   "max_s": 5.916001100558788e-06,
+   "counts": [
+    9,
+    9,
+    10
+   ],
+   "ok": true,
+   "log2_work": 4,
+   "stats": {
+    "assignments": 16
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 6.972333115603154e-06,
+   "min_s": 6.54199902783148e-06,
+   "max_s": 7.624999852851033e-06,
+   "counts": [
+    9,
+    9,
+    10
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 3.731966717168689e-05,
+   "min_s": 3.149999974993989e-05,
+   "max_s": 4.7583998821210116e-05,
+   "counts": [
+    9,
+    9,
+    10
+   ],
+   "ok": true,
+   "log2_work": 4,
+   "stats": {
+    "clusters": 4,
+    "edge_bits_S": 8,
+    "shared_vars_B": 4,
+    "paper_step_model_log2": 8
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 9.427766660034347e-05,
+   "min_s": 8.24999988253694e-05,
+   "max_s": 0.0001095000006898772,
+   "counts": [
+    9,
+    9,
+    10
+   ],
+   "ok": true,
+   "log2_work": 6.321928094887362,
+   "stats": {
+    "points": 5,
+    "full_sums": 5,
+    "assignments": 80
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 4,
+   "skipped": false,
+   "mean_s": 0.0001339310001640115,
+   "min_s": 0.00012629199773073196,
+   "max_s": 0.00014520900003844872,
+   "counts": [
+    9,
+    9,
+    10
+   ],
+   "ok": true,
+   "log2_work": 6.0,
+   "stats": {
+    "rewired_occurrences": 4,
+    "subsets": 16,
+    "group_sums": 33
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 4.4860025809612125e-06,
+   "min_s": 3.25000291923061e-06,
+   "max_s": 6.541002221638337e-06,
+   "counts": [
+    27,
+    32,
+    29
+   ],
+   "ok": true,
+   "log2_work": 6,
+   "stats": {
+    "assignments": 64
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 1.3777999508117015e-05,
+   "min_s": 1.2249998690094799e-05,
+   "max_s": 1.6000001778593287e-05,
+   "counts": [
+    27,
+    32,
+    29
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 6.506933520237605e-05,
+   "min_s": 6.300000313785858e-05,
+   "max_s": 6.800000119255856e-05,
+   "counts": [
+    27,
+    32,
+    29
+   ],
+   "ok": true,
+   "log2_work": 5,
+   "stats": {
+    "clusters": 6,
+    "edge_bits_S": 12,
+    "shared_vars_B": 5,
+    "paper_step_model_log2": 12
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 0.00038388866596505977,
+   "min_s": 0.00027270799910183996,
+   "max_s": 0.0004744580000988208,
+   "counts": [
+    27,
+    32,
+    29
+   ],
+   "ok": true,
+   "log2_work": 8.807354922057604,
+   "stats": {
+    "points": 7,
+    "full_sums": 7,
+    "assignments": 448
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 6,
+   "skipped": false,
+   "mean_s": 0.0008284859989847367,
+   "min_s": 0.0002610829978948459,
+   "max_s": 0.0011679999988700729,
+   "counts": [
+    27,
+    32,
+    29
+   ],
+   "ok": true,
+   "log2_work": 9.0,
+   "stats": {
+    "rewired_occurrences": 6,
+    "subsets": 64,
+    "group_sums": 72
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 5.930332311739524e-06,
+   "min_s": 4.7909998102113605e-06,
+   "max_s": 7.624999852851033e-06,
+   "counts": [
+    112,
+    85,
+    77
+   ],
+   "ok": true,
+   "log2_work": 8,
+   "stats": {
+    "assignments": 256
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 2.3485667043132707e-05,
+   "min_s": 2.204099655500613e-05,
+   "max_s": 2.508300167392008e-05,
+   "counts": [
+    112,
+    85,
+    77
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 0.00017084733311397335,
+   "min_s": 0.00011649999942164868,
+   "max_s": 0.00020279200180084445,
+   "counts": [
+    112,
+    85,
+    77
+   ],
+   "ok": true,
+   "log2_work": 7,
+   "stats": {
+    "clusters": 8,
+    "edge_bits_S": 16,
+    "shared_vars_B": 7,
+    "paper_step_model_log2": 16
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 0.0022679306675854605,
+   "min_s": 0.0020554170005198102,
+   "max_s": 0.002651583999977447,
+   "counts": [
+    112,
+    85,
+    77
+   ],
+   "ok": true,
+   "log2_work": 11.169925001442312,
+   "stats": {
+    "points": 9,
+    "full_sums": 9,
+    "assignments": 2304
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 8,
+   "skipped": false,
+   "mean_s": 0.009953097333588326,
+   "min_s": 0.006263125000259606,
+   "max_s": 0.012227041999722132,
+   "counts": [
+    112,
+    85,
+    77
+   ],
+   "ok": true,
+   "log2_work": 12.0,
+   "stats": {
+    "rewired_occurrences": 8,
+    "subsets": 256,
+    "group_sums": 248
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 8.625000191386789e-06,
+   "min_s": 6.9160014390945435e-06,
+   "max_s": 1.1042000551242381e-05,
+   "counts": [
+    330,
+    197,
+    285
+   ],
+   "ok": true,
+   "log2_work": 10,
+   "stats": {
+    "assignments": 1024
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 5.7763999696665756e-05,
+   "min_s": 5.116700049256906e-05,
+   "max_s": 6.62079983158037e-05,
+   "counts": [
+    330,
+    197,
+    285
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 0.0014549443330906797,
+   "min_s": 0.0013479580011335202,
+   "max_s": 0.001583499997650506,
+   "counts": [
+    330,
+    197,
+    285
+   ],
+   "ok": true,
+   "log2_work": 10,
+   "stats": {
+    "clusters": 10,
+    "edge_bits_S": 20,
+    "shared_vars_B": 10,
+    "paper_step_model_log2": 20
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 0.011052347000562198,
+   "min_s": 0.009497666000243044,
+   "max_s": 0.013933624999481253,
+   "counts": [
+    330,
+    197,
+    285
+   ],
+   "ok": true,
+   "log2_work": 13.321928094887362,
+   "stats": {
+    "points": 10,
+    "full_sums": 10,
+    "assignments": 10240
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 10,
+   "skipped": false,
+   "mean_s": 0.04710637500102166,
+   "min_s": 0.016600584000116214,
+   "max_s": 0.09310541600279976,
+   "counts": [
+    330,
+    197,
+    285
+   ],
+   "ok": true,
+   "log2_work": 14.0,
+   "stats": {
+    "rewired_occurrences": 9,
+    "subsets": 512,
+    "group_sums": 168
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 1.7250000382773578e-05,
+   "min_s": 1.4417000784305856e-05,
+   "max_s": 2.1374999050749466e-05,
+   "counts": [
+    730,
+    628,
+    884
+   ],
+   "ok": true,
+   "log2_work": 12,
+   "stats": {
+    "assignments": 4096
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 9.434700041310862e-05,
+   "min_s": 6.774999928893521e-05,
+   "max_s": 0.00011704099961207248,
+   "counts": [
+    730,
+    628,
+    884
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.003386958000191953,
+   "min_s": 0.0008297910026158206,
+   "max_s": 0.006177208000735845,
+   "counts": [
+    730,
+    628,
+    884
+   ],
+   "ok": true,
+   "log2_work": 12,
+   "stats": {
+    "clusters": 12,
+    "edge_bits_S": 25,
+    "shared_vars_B": 9,
+    "paper_step_model_log2": 25
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.053640805332785625,
+   "min_s": 0.04324208300022292,
+   "max_s": 0.06572975000017323,
+   "counts": [
+    730,
+    628,
+    884
+   ],
+   "ok": true,
+   "log2_work": 15.584962500721156,
+   "stats": {
+    "points": 10,
+    "full_sums": 10,
+    "assignments": 40960
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 12,
+   "skipped": false,
+   "mean_s": 0.3596328196678466,
+   "min_s": 0.1454256670003815,
+   "max_s": 0.7431140830012737,
+   "counts": [
+    730,
+    628,
+    884
+   ],
+   "ok": true,
+   "log2_work": 17.0,
+   "stats": {
+    "rewired_occurrences": 9,
+    "subsets": 512,
+    "group_sums": 145
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 3.687466596602462e-05,
+   "min_s": 3.1249997846316546e-05,
+   "max_s": 4.46660014858935e-05,
+   "counts": [
+    2671,
+    3212,
+    3432
+   ],
+   "ok": true,
+   "log2_work": 14,
+   "stats": {
+    "assignments": 16384
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 0.0001925549998607797,
+   "min_s": 0.00016904099902603775,
+   "max_s": 0.00023891599994385615,
+   "counts": [
+    2671,
+    3212,
+    3432
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 0.014018013667130921,
+   "min_s": 0.006658458001766121,
+   "max_s": 0.027763250000134576,
+   "counts": [
+    2671,
+    3212,
+    3432
+   ],
+   "ok": true,
+   "log2_work": 14,
+   "stats": {
+    "clusters": 14,
+    "edge_bits_S": 28,
+    "shared_vars_B": 12,
+    "paper_step_model_log2": 28
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 0.2810902223342661,
+   "min_s": 0.2763973330002045,
+   "max_s": 0.2856448750026175,
+   "counts": [
+    2671,
+    3212,
+    3432
+   ],
+   "ok": true,
+   "log2_work": 17.70043971814109,
+   "stats": {
+    "points": 12,
+    "full_sums": 12,
+    "assignments": 196608
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 14,
+   "skipped": false,
+   "mean_s": 3.6040563193309936,
+   "min_s": 1.0671494579983118,
+   "max_s": 8.266385249997256,
+   "counts": [
+    2671,
+    3212,
+    3432
+   ],
+   "ok": true,
+   "log2_work": 19.0,
+   "stats": {
+    "rewired_occurrences": 11,
+    "subsets": 2048,
+    "group_sums": 1412
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.00011961133350268938,
+   "min_s": 0.00010837499939952977,
+   "max_s": 0.00013820900130667724,
+   "counts": [
+    9168,
+    9052,
+    8096
+   ],
+   "ok": true,
+   "log2_work": 16,
+   "stats": {
+    "assignments": 65536
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.0002124860002368223,
+   "min_s": 0.0001588750019436702,
+   "max_s": 0.00026900000011664815,
+   "counts": [
+    9168,
+    9052,
+    8096
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 0.02390500000061972,
+   "min_s": 0.014426000001549255,
+   "max_s": 0.02945249999902444,
+   "counts": [
+    9168,
+    9052,
+    8096
+   ],
+   "ok": true,
+   "log2_work": 14,
+   "stats": {
+    "clusters": 16,
+    "edge_bits_S": 33,
+    "shared_vars_B": 14,
+    "paper_step_model_log2": 33
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 1.4304866670014842,
+   "min_s": 1.273472667002352,
+   "max_s": 1.5713328340025328,
+   "counts": [
+    9168,
+    9052,
+    8096
+   ],
+   "ok": true,
+   "log2_work": 20.0,
+   "stats": {
+    "points": 15,
+    "full_sums": 15,
+    "assignments": 983040
+   }
+  },
+  {
+   "solver": "openai_split",
+   "family": "sparse",
+   "n": 16,
+   "skipped": false,
+   "mean_s": 25.88810015300017,
+   "min_s": 13.14430483400065,
+   "max_s": 42.16124537500218,
+   "counts": [
+    9168,
+    9052,
+    8096
+   ],
+   "ok": true,
+   "log2_work": 23.0,
+   "stats": {
+    "rewired_occurrences": 14,
+    "subsets": 16384,
+    "group_sums": 32758
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.000521333333987665,
+   "min_s": 0.00049504100024933,
+   "max_s": 0.0005589169995801058,
+   "counts": [
+    27344,
+    28192,
+    26851
+   ],
+   "ok": true,
+   "log2_work": 18,
+   "stats": {
+    "assignments": 262144
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.0005356529994363276,
+   "min_s": 0.00019116699695587158,
+   "max_s": 0.0008446669999102596,
+   "counts": [
+    27344,
+    28192,
+    26851
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 0.06107113900119051,
+   "min_s": 0.029691417003050447,
+   "max_s": 0.12085720800314448,
+   "counts": [
+    27344,
+    28192,
+    26851
+   ],
+   "ok": true,
+   "log2_work": 16,
+   "stats": {
+    "clusters": 18,
+    "edge_bits_S": 36,
+    "shared_vars_B": 14,
+    "paper_step_model_log2": 36
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 18,
+   "skipped": false,
+   "mean_s": 6.551428222333925,
+   "min_s": 4.595212000000174,
+   "max_s": 8.774035375001404,
+   "counts": [
+    27344,
+    28192,
+    26851
+   ],
+   "ok": true,
+   "log2_work": 22.169925001442312,
+   "stats": {
+    "points": 18,
+    "full_sums": 18,
+    "assignments": 4718592
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 0.0020161246672311486,
+   "min_s": 0.0018850829983421136,
+   "max_s": 0.0022108330012997612,
+   "counts": [
+    95288,
+    96300,
+    75528
+   ],
+   "ok": true,
+   "log2_work": 20,
+   "stats": {
+    "assignments": 1048576
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 0.0007840693348650044,
+   "min_s": 0.0005777500009571668,
+   "max_s": 0.001102791000448633,
+   "counts": [
+    95288,
+    96300,
+    75528
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 20,
+   "skipped": false,
+   "mean_s": 0.1465182220005469,
+   "min_s": 0.060731707999366336,
+   "max_s": 0.24563495800248347,
+   "counts": [
+    95288,
+    96300,
+    75528
+   ],
+   "ok": true,
+   "log2_work": 17,
+   "stats": {
+    "clusters": 20,
+    "edge_bits_S": 43,
+    "shared_vars_B": 15,
+    "paper_step_model_log2": 43
+   }
+  },
+  {
+   "solver": "openai_naive",
+   "family": "sparse",
+   "n": 20,
+   "skipped": true,
+   "reason": "predicted work 2^24.2 > 2^23"
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 0.008129750333561484,
+   "min_s": 0.0076775000015913974,
+   "max_s": 0.008521291998476954,
+   "counts": [
+    193050,
+    317672,
+    188712
+   ],
+   "ok": true,
+   "log2_work": 22,
+   "stats": {
+    "assignments": 4194304
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 0.001711736667251292,
+   "min_s": 0.0012570840008265804,
+   "max_s": 0.0024150419994839467,
+   "counts": [
+    193050,
+    317672,
+    188712
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 22,
+   "skipped": false,
+   "mean_s": 0.8665720966661562,
+   "min_s": 0.5388427910002065,
+   "max_s": 1.0471369580009195,
+   "counts": [
+    193050,
+    317672,
+    188712
+   ],
+   "ok": true,
+   "log2_work": 19,
+   "stats": {
+    "clusters": 22,
+    "edge_bits_S": 45,
+    "shared_vars_B": 19,
+    "paper_step_model_log2": 45
+   }
+  },
+  {
+   "solver": "bruteforce",
+   "family": "sparse",
+   "n": 24,
+   "skipped": true,
+   "reason": "predicted work 2^24.0 > 2^23"
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 24,
+   "skipped": false,
+   "mean_s": 0.001963333665723136,
+   "min_s": 0.0015109999985725153,
+   "max_s": 0.0025263339994126,
+   "counts": [
+    695248,
+    592488,
+    756184
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 24,
+   "skipped": false,
+   "mean_s": 2.9408295279996914,
+   "min_s": 0.26558708399898023,
+   "max_s": 7.9456804580004246,
+   "counts": [
+    695248,
+    592488,
+    756184
+   ],
+   "ok": true,
+   "log2_work": 22,
+   "stats": {
+    "clusters": 24,
+    "edge_bits_S": 49,
+    "shared_vars_B": 22,
+    "paper_step_model_log2": 49
+   }
+  },
+  {
+   "solver": "dpll",
+   "family": "sparse",
+   "n": 26,
+   "skipped": false,
+   "mean_s": 0.005460083333067208,
+   "min_s": 0.004688749999331776,
+   "max_s": 0.006755250000423985,
+   "counts": [
+    3010754,
+    1813008,
+    2695524
+   ],
+   "ok": true,
+   "log2_work": 0.0,
+   "stats": {}
+  },
+  {
+   "solver": "anthropic_level0",
+   "family": "sparse",
+   "n": 26,
+   "skipped": false,
+   "mean_s": 7.328322611000961,
+   "min_s": 4.455225000001519,
+   "max_s": 8.95885891600119,
+   "counts": [
+    3010754,
+    1813008,
+    2695524
+   ],
+   "ok": true,
+   "log2_work": 22,
+   "stats": {
+    "clusters": 26,
+    "edge_bits_S": 52,
+    "shared_vars_B": 22,
+    "paper_step_model_log2": 52
+   }
+  }
+ ],
+ "fits": {
+  "threshold": {
+   "bruteforce": [
+    1.9891945101025204,
+    3
+   ],
+   "dpll": [
+    null,
+    0
+   ],
+   "anthropic_level0": [
+    1.9710343906172019,
+    7
+   ],
+   "openai_naive": [
+    2.118236231251934,
+    6
+   ],
+   "openai_split": [
+    null,
+    1
+   ]
+  },
+  "sparse": {
+   "bruteforce": [
+    null,
+    2
+   ],
+   "dpll": [
+    1.3364126544563093,
+    3
+   ],
+   "anthropic_level0": [
+    1.7111395742454203,
+    9
+   ],
+   "openai_naive": [
+    2.228359607040627,
+    6
+   ],
+   "openai_split": [
+    2.727091985724161,
+    5
+   ]
+  }
+ },
+ "clique_level": [
+  {
+   "trial": 0,
+   "Z_level0": 4255,
+   "Z_level1": 4255,
+   "ok": true,
+   "level0_s": 0.051393333000305574,
+   "level1_s": 0.06456249999973807,
+   "level0_edge_bits": 18,
+   "level1_edge_bits": 9
+  },
+  {
+   "trial": 1,
+   "Z_level0": -7125,
+   "Z_level1": -7125,
+   "ok": true,
+   "level0_s": 0.051490290999936406,
+   "level1_s": 0.06441845800145529,
+   "level0_edge_bits": 18,
+   "level1_edge_bits": 9
+  },
+  {
+   "trial": 2,
+   "Z_level0": -4972,
+   "Z_level1": -4972,
+   "ok": true,
+   "level0_s": 0.0512056660008966,
+   "level1_s": 0.06448974999875645,
+   "level0_edge_bits": 18,
+   "level1_edge_bits": 9
+  }
+ ],
+ "quick": false
+}
